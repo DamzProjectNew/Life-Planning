@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Life Planning 2026 — 2030</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="loader">
+    <div class="loader-symbol">⚖</div>
+    <div class="loader-title">LIFE PLANNING</div>
+    <div class="loader-year">2026 — 2030</div>
+    <div class="loader-track"><div id="loaderBar"></div></div>
+    <div id="loaderPercent">0%</div>
+  </div>
+
+  <canvas id="particles"></canvas>
+  <div class="grid"></div>
+  <div class="glow glow-one"></div>
+  <div class="glow glow-two"></div>
+
+  <nav class="navbar">
+    <div class="brand"><span class="brand-logo">⚖</span><span>LIFE PLANNING</span></div>
+    <div class="counter"><span id="currentSlide">01</span><i>/</i><span>07</span></div>
+  </nav>
+
+  <main class="presentation">
+
+    <!-- 01 DATA DIRI -->
+    <section class="slide profile-slide">
+      <div class="profile-layout">
+        <div class="profile-copy">
+          <div class="label">01 — DATA DIRI</div>
+          <div class="eyebrow">MY LIFE PLANNING • 2026 — 2030</div>
+          <h1>MEMBANGUN<br><span>MASA DEPAN.</span></h1>
+          <p class="intro">Perjalanan dari seorang pelajar menuju mahasiswa Ilmu Hukum dan mempersiapkan diri untuk menjadi hakim.</p>
+
+          <div class="data-grid">
+            <div class="data-item"><small>NAMA</small><strong>NAMA LENGKAP</strong></div>
+            <div class="data-item"><small>KELAS</small><strong>XII.D</strong></div>
+            <div class="data-item full"><small>SEKOLAH</small><strong>SMA NEGERI 1 TARUMAJAYA</strong></div>
+          </div>
+
+          <div class="goal-chip"><span>⚖</span><div><small>CITA-CITA</small><strong>MENJADI HAKIM</strong></div></div>
+        </div>
+
+        <div class="profile-visual">
+          <div class="photo-orbit orbit-one"></div>
+          <div class="photo-orbit orbit-two"></div>
+          <div class="photo-card">
+            <img src="foto-saya.png" alt="Foto diri">
+            <div class="photo-overlay"></div>
+            <div class="photo-tag"><b>01</b><span>MY JOURNEY</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 -->
+    <section class="slide">
+      <div class="content">
+        <div class="label">02 — TAHUN 2026</div>
+        <div class="year">2026</div>
+        <h2>MEMULAI <span>PERJALANAN.</span></h2>
+        <p class="subtitle">Fokus menyelesaikan pendidikan SMA dan mempersiapkan diri menuju perguruan tinggi.</p>
+
+        <div class="cards three">
+          <article class="card"><b>01</b><h3>AKADEMIK</h3><p>Meningkatkan prestasi dan kemampuan belajar.</p></article>
+          <article class="card"><b>02</b><h3>PERSIAPAN</h3><p>Mempersiapkan diri menghadapi seleksi perguruan tinggi.</p></article>
+          <article class="card"><b>03</b><h3>ILMU HUKUM</h3><p>Mulai mengenal dasar-dasar hukum dan dunia profesi hukum.</p></article>
+        </div>
+        <div class="milestone">TARGET 2026 <span>•</span> SIAP MELANJUTKAN PENDIDIKAN</div>
+      </div>
+    </section>
+
+    <!-- 03 -->
+    <section class="slide">
+      <div class="content">
+        <div class="label">03 — TAHUN 2027</div>
+        <div class="year">2027</div>
+        <h2>MASUK <span>UNIVERSITAS BRAWIJAYA.</span></h2>
+        <p class="subtitle">Memulai kehidupan sebagai mahasiswa S1 Ilmu Hukum.</p>
+
+        <div class="ub-layout">
+          <div class="ub-card">
+            <div class="ub-logo-wrap">
+              <img src="logo-ub.png" alt="Logo Universitas Brawijaya"
+                   onerror="this.style.display='none';document.getElementById('ubFallback').style.display='grid'">
+              <div id="ubFallback">UB</div>
+            </div>
+            <h3>UNIVERSITAS BRAWIJAYA</h3>
+            <p>FAKULTAS HUKUM</p>
+          </div>
+
+          <div class="ub-info">
+            <div class="degree">S1 ILMU HUKUM</div>
+            <p>Menargetkan Universitas Brawijaya sebagai tempat melanjutkan pendidikan tinggi untuk mempelajari ilmu hukum secara mendalam.</p>
+            <div class="mini-grid">
+              <span>🎓 Pendidikan</span><span>📚 Ilmu Hukum</span><span>🧠 Berpikir Kritis</span><span>⚖️ Calon Hakim</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="journey-line">
+          <span>LULUS SMA</span><i></i><span>DITERIMA UB</span><i></i><span>S1 ILMU HUKUM</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 -->
+    <section class="slide">
+      <div class="content">
+        <div class="label">04 — TAHUN 2028</div>
+        <div class="year">2028</div>
+        <h2>MEMPERKUAT <span>ILMU HUKUM.</span></h2>
+        <p class="subtitle">Membangun kemampuan akademik dan kemampuan berpikir sebagai mahasiswa hukum.</p>
+
+        <div class="cards four">
+          <article class="card"><div class="icon">📚</div><h3>PENGETAHUAN</h3><p>Memahami dasar dan berbagai bidang ilmu hukum.</p></article>
+          <article class="card"><div class="icon">🧠</div><h3>ANALISIS</h3><p>Melatih kemampuan menganalisis persoalan hukum.</p></article>
+          <article class="card"><div class="icon">⚖️</div><h3>ARGUMENTASI</h3><p>Membangun kemampuan menyusun argumentasi yang logis.</p></article>
+          <article class="card"><div class="icon">🎤</div><h3>KOMUNIKASI</h3><p>Meningkatkan kemampuan berbicara dan berdiskusi.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 -->
+    <section class="slide">
+      <div class="content">
+        <div class="label">05 — TAHUN 2029</div>
+        <div class="year">2029</div>
+        <h2>MEMPERSIAPKAN <span>KARIER HUKUM.</span></h2>
+        <p class="subtitle">Membangun kompetensi dan karakter untuk memasuki dunia profesi hukum.</p>
+
+        <div class="career">
+          <article><b>01</b><h3>HUKUM ACARA</h3><p>Memperdalam pemahaman mengenai proses hukum.</p></article>
+          <article><b>02</b><h3>PENGALAMAN</h3><p>Mengembangkan pengalaman akademik yang relevan.</p></article>
+          <article><b>03</b><h3>KARIER</h3><p>Mempelajari jalur profesi hukum dan persyaratan yang berlaku.</p></article>
+        </div>
+
+        <div class="focus-line">FOKUS <span>→</span> KOMPETENSI <span>→</span> KARAKTER <span>→</span> KESIAPAN</div>
+      </div>
+    </section>
+
+    <!-- 06 -->
+    <section class="slide">
+      <div class="content">
+        <div class="label">06 — TAHUN 2030</div>
+        <div class="year">2030</div>
+        <h2>MENUJU CITA-CITA <span>MENJADI HAKIM.</span></h2>
+        <p class="subtitle">Mempersiapkan diri menuju jalur profesi hukum sesuai pendidikan, persyaratan, dan ketentuan yang berlaku.</p>
+
+        <div class="judge-box">
+          <div class="judge-symbol">⚖</div>
+          <div><small>TUJUAN UTAMA</small><h3>CALON HAKIM</h3><p>Integritas • Pengetahuan • Objektivitas • Disiplin • Tanggung Jawab</p></div>
+        </div>
+
+        <div class="values">
+          <span>INTEGRITAS</span><span>ILMU</span><span>OBJEKTIVITAS</span><span>DISIPLIN</span><span>KEADILAN</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07 -->
+    <section class="slide final-slide">
+      <div class="final">
+        <div class="label">07 — GARIS BESAR PERJALANAN</div>
+        <div class="final-symbol">⚖</div>
+        <h2>DARI MIMPI <span>MENJADI TUJUAN.</span></h2>
+        <p>Perjalanan besar dimulai dari satu langkah kecil hari ini.</p>
+
+        <div class="timeline-final">
+          <div><b>2026</b><span>PELAJAR</span></div><i></i>
+          <div><b>2027</b><span>MAHASISWA UB</span></div><i></i>
+          <div><b>2028</b><span>ILMU HUKUM</span></div><i></i>
+          <div><b>2029</b><span>PERSIAPAN</span></div><i></i>
+          <div><b>2030</b><span>CALON HAKIM</span></div>
+        </div>
+
+        <div class="future-progress">
+          <div class="progress-head"><span>FUTURE JUDGE</span><strong id="percent">0%</strong></div>
+          <div class="progress-track"><div id="progressBar"></div></div>
+          <div id="progressMessage">PERJALANAN DIMULAI</div>
+        </div>
+
+        <div class="quote">“Dari mimpi menjadi tujuan, dari tujuan menjadi perjalanan.”</div>
+      </div>
+    </section>
+
+  </main>
+
+  <button class="nav-btn prev" id="prevBtn">←</button>
+  <button class="nav-btn next" id="nextBtn">→</button>
+  <div class="dots" id="dots"></div>
+  <div class="hint">← → • GULIR • GESER</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
